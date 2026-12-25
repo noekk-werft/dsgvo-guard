@@ -39,7 +39,7 @@ Das Plugin findet E-Mail, Telefon, Adresse, IBAN usw. und zeigt sie an. Was du d
 Das Plugin ist also ein Wächter. Es zeigt, wo personenbezogene Daten liegen. Ob sie bleiben dürfen, entscheidest du.
 
 ## Unterstützen
-DSGVO Guard ist kostenlos und Open Source. Wenn es dir hilft, freue ich mich über einen Kaffee: https://buymeacoffee.com/thor040175
+DSGVO Guard ist kostenlos und Open Source. Wenn es dir hilft, freue ich mich über einen Kaffee: https://buymeacoffee.com/noekkwerft
 
 ## Grenzen
 - Obsidian erlaubt Plugins keinen Eingriff in Obsidian Sync oder Publish, dort kann nur gewarnt werden. Blockieren kann nur der Git-Hook.

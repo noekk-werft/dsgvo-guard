@@ -2,7 +2,7 @@
 
 Finds personal data in your Obsidian vault before it ends up where it should not: IBANs, tax IDs, credit cards, API keys and more. Built with German and EU data protection (GDPR, "DSGVO") in mind. Everything runs locally and offline; nothing is sent anywhere.
 
-<a href="https://buymeacoffee.com/thor040175"><img src="docs/buy-me-a-coffee.svg" alt="Buy me a coffee" width="200"></a>
+<a href="https://buymeacoffee.com/noekkwerft"><img src="docs/buy-me-a-coffee.svg" alt="Buy me a coffee" width="200"></a>
 
 > Prototype (0.1.1). Pattern matching, not legal advice. Deutsche Anleitung: [ANLEITUNG.md](ANLEITUNG.md).
 
@@ -72,7 +72,7 @@ Copy `main.js` and `manifest.json` into `<vault>/.obsidian/plugins/dsgvo-guard/`
 
 ## Support
 
-DSGVO Guard is free and open source. If it keeps personal data out of places it does not belong, a coffee helps me keep improving it: [Buy me a coffee](https://buymeacoffee.com/thor040175). Built together with an AI assistant.
+DSGVO Guard is free and open source. If it keeps personal data out of places it does not belong, a coffee helps me keep improving it: [Buy me a coffee](https://buymeacoffee.com/noekkwerft). Built together with an AI assistant.
 
 ## License
 
